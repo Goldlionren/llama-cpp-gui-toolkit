@@ -1,0 +1,27 @@
+@"
+.venv/
+__pycache__/
+*.pyc
+
+dist/
+build/
+*.spec
+
+*.bat
+*.log
+*.tmp
+
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+llama_cpp_gui_config.json
+llama_cpp_gguf_converter_config.json
+hf_model_downloader_gui_config.json
+
+.DS_Store
+Thumbs.db
+"@ | Out-File -Encoding utf8 .gitignore
